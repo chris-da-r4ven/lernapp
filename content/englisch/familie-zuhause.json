@@ -1,0 +1,185 @@
+{
+  "id": "familie-zuhause",
+  "title": "Familie & Zuhause",
+  "icon": "🏠",
+  "group": "Familie & Zuhause",
+  "order": 90,
+  "kind": "vokabeln",
+  "sides": {
+    "a": "Deutsch",
+    "b": "Englisch"
+  },
+  "items": [
+    {
+      "id": "family",
+      "a": "die Familie",
+      "b": "family",
+      "ex": "My {family} is big.",
+      "exDe": "Meine Familie ist groß.",
+      "aAlt": [
+        "Familie"
+      ]
+    },
+    {
+      "id": "home",
+      "a": "das Zuhause, das Heim",
+      "b": "home",
+      "ex": "I am at {home} today.",
+      "exDe": "Ich bin heute zu Hause.",
+      "aAlt": [
+        "Heim",
+        "Zuhause",
+        "Zuhause, das Heim",
+        "das Heim",
+        "das Zuhause"
+      ]
+    },
+    {
+      "id": "to live",
+      "a": "wohnen, leben",
+      "b": "to live",
+      "ex": "I {live} in a small town.",
+      "exDe": "Ich wohne in einer kleinen Stadt.",
+      "aAlt": [
+        "wohnen",
+        "leben"
+      ],
+      "bAlt": [
+        "live"
+      ]
+    },
+    {
+      "id": "house",
+      "a": "das Haus",
+      "b": "house",
+      "ex": "Our {house} is yellow.",
+      "exDe": "Unser Haus ist gelb.",
+      "aAlt": [
+        "Haus"
+      ]
+    },
+    {
+      "id": "flat",
+      "a": "die Wohnung",
+      "b": "flat",
+      "ex": "We live in a {flat}.",
+      "exDe": "Wir wohnen in einer Wohnung.",
+      "aAlt": [
+        "Wohnung"
+      ]
+    },
+    {
+      "id": "mum",
+      "a": "die Mama",
+      "b": "mum",
+      "ex": "My {mum} is a teacher.",
+      "exDe": "Meine Mama ist Lehrerin.",
+      "aAlt": [
+        "Mama"
+      ]
+    },
+    {
+      "id": "dad",
+      "a": "der Papa",
+      "b": "dad",
+      "ex": "My {dad} likes football.",
+      "exDe": "Mein Papa mag Fußball.",
+      "aAlt": [
+        "Papa"
+      ]
+    },
+    {
+      "id": "sister",
+      "a": "die Schwester",
+      "b": "sister",
+      "ex": "My {sister} is eight.",
+      "exDe": "Meine Schwester ist acht.",
+      "aAlt": [
+        "Schwester"
+      ]
+    },
+    {
+      "id": "brother",
+      "a": "der Bruder",
+      "b": "brother",
+      "ex": "My {brother} is twelve.",
+      "exDe": "Mein Bruder ist zwölf.",
+      "aAlt": [
+        "Bruder"
+      ]
+    },
+    {
+      "id": "grandpa",
+      "a": "der Opa",
+      "b": "grandpa",
+      "ex": "My {grandpa} has a big garden.",
+      "exDe": "Mein Opa hat einen großen Garten.",
+      "aAlt": [
+        "Opa"
+      ]
+    },
+    {
+      "id": "grandma",
+      "a": "die Oma",
+      "b": "grandma",
+      "ex": "My {grandma} makes a cake.",
+      "exDe": "Meine Oma backt einen Kuchen.",
+      "aAlt": [
+        "Oma"
+      ]
+    },
+    {
+      "id": "cat",
+      "a": "die Katze",
+      "b": "cat",
+      "ex": "The {cat} is on my bed.",
+      "exDe": "Die Katze ist auf meinem Bett.",
+      "aAlt": [
+        "Katze"
+      ]
+    },
+    {
+      "id": "dog",
+      "a": "der Hund",
+      "b": "dog",
+      "ex": "Our {dog} is brown.",
+      "exDe": "Unser Hund ist braun.",
+      "aAlt": [
+        "Hund"
+      ]
+    },
+    {
+      "id": "his",
+      "a": "sein / seine",
+      "b": "his",
+      "ex": "Tom is in the garden with {his} dog.",
+      "exDe": "Tom ist mit seinem Hund im Garten.",
+      "aAlt": [
+        "sein",
+        "seine"
+      ]
+    },
+    {
+      "id": "him",
+      "a": "ihm, ihn",
+      "b": "him",
+      "ex": "Ben is my friend. I like {him}.",
+      "exDe": "Ben ist mein Freund. Ich mag ihn.",
+      "aAlt": [
+        "ihm",
+        "ihn"
+      ]
+    },
+    {
+      "id": "there are",
+      "a": "es gibt, das sind",
+      "b": "there are",
+      "ex": "In my family {there are} five people.",
+      "exDe": "In meiner Familie gibt es fünf Personen.",
+      "aAlt": [
+        "es gibt",
+        "das sind"
+      ]
+    }
+  ]
+}

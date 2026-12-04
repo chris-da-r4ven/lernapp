@@ -1,7 +1,7 @@
 {
-  "version": 26,
-  "updated": "2026-11-17",
-  "hash": "6307991ce271e5ab",
+  "version": 27,
+  "updated": "2026-12-04",
+  "hash": "6e5ed9b6833eb86c",
   "minApp": 6,
   "app": {
     "modes": [
@@ -94,6 +94,24 @@
           "title": "am, is oder are?",
           "file": "englisch/be-formen.json",
           "group": "Grammatik"
+        },
+        {
+          "id": "familie-zuhause",
+          "title": "Familie & Zuhause",
+          "file": "englisch/familie-zuhause.json",
+          "group": "Familie & Zuhause"
+        },
+        {
+          "id": "zimmer-geburtstag",
+          "title": "Zimmer & Geburtstag",
+          "file": "englisch/zimmer-geburtstag.json",
+          "group": "Familie & Zuhause"
+        },
+        {
+          "id": "am-fluss",
+          "title": "Am Fluss",
+          "file": "englisch/am-fluss.json",
+          "group": "Familie & Zuhause"
         }
       ]
     },

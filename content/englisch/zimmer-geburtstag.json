@@ -1,0 +1,183 @@
+{
+  "id": "zimmer-geburtstag",
+  "title": "Zimmer & Geburtstag",
+  "icon": "🎂",
+  "group": "Familie & Zuhause",
+  "order": 92,
+  "kind": "vokabeln",
+  "sides": {
+    "a": "Deutsch",
+    "b": "Englisch"
+  },
+  "items": [
+    {
+      "id": "bedroom",
+      "a": "das Schlafzimmer, das Kinderzimmer",
+      "b": "bedroom",
+      "ex": "My {bedroom} is blue.",
+      "exDe": "Mein Zimmer ist blau.",
+      "aAlt": [
+        "Kinderzimmer",
+        "Schlafzimmer",
+        "Schlafzimmer, das Kinderzimmer",
+        "das Kinderzimmer",
+        "das Schlafzimmer"
+      ]
+    },
+    {
+      "id": "own",
+      "a": "eigene / eigener / eigenes",
+      "b": "own",
+      "ex": "I have my {own} room.",
+      "exDe": "Ich habe mein eigenes Zimmer.",
+      "aAlt": [
+        "eigene",
+        "eigener",
+        "eigenes"
+      ]
+    },
+    {
+      "id": "room",
+      "a": "das Zimmer, der Raum, der Platz",
+      "b": "room",
+      "ex": "This {room} is very big.",
+      "exDe": "Dieser Raum ist sehr groß.",
+      "aAlt": [
+        "Platz",
+        "Raum",
+        "Zimmer",
+        "Zimmer, der Raum, der Platz",
+        "das Zimmer",
+        "der Platz",
+        "der Raum"
+      ]
+    },
+    {
+      "id": "to share",
+      "a": "teilen",
+      "b": "to share",
+      "ex": "I {share} my room with my sister.",
+      "exDe": "Ich teile mein Zimmer mit meiner Schwester.",
+      "bAlt": [
+        "share"
+      ]
+    },
+    {
+      "id": "birthday",
+      "a": "der Geburtstag",
+      "b": "birthday",
+      "ex": "Today is my {birthday}!",
+      "exDe": "Heute ist mein Geburtstag!",
+      "aAlt": [
+        "Geburtstag"
+      ]
+    },
+    {
+      "id": "party",
+      "a": "die Party, die Feier",
+      "b": "party",
+      "ex": "Come to my birthday {party}!",
+      "exDe": "Komm zu meiner Geburtstagsfeier!",
+      "aAlt": [
+        "Feier",
+        "Party",
+        "Party, die Feier",
+        "die Feier",
+        "die Party"
+      ]
+    },
+    {
+      "id": "hat",
+      "a": "der Hut",
+      "b": "hat",
+      "ex": "Dad has a funny {hat}.",
+      "exDe": "Papa hat einen lustigen Hut.",
+      "aAlt": [
+        "Hut"
+      ]
+    },
+    {
+      "id": "funny",
+      "a": "lustig, witzig, komisch, merkwürdig",
+      "b": "funny",
+      "ex": "The film is very {funny}.",
+      "exDe": "Der Film ist sehr lustig.",
+      "aAlt": [
+        "lustig",
+        "witzig",
+        "komisch",
+        "merkwürdig"
+      ]
+    },
+    {
+      "id": "cheeky",
+      "a": "frech",
+      "b": "cheeky",
+      "ex": "My little brother is {cheeky}.",
+      "exDe": "Mein kleiner Bruder ist frech."
+    },
+    {
+      "id": "crazy",
+      "a": "verrückt",
+      "b": "crazy",
+      "ex": "Our cat is a bit {crazy}.",
+      "exDe": "Unsere Katze ist ein bisschen verrückt."
+    },
+    {
+      "id": "very",
+      "a": "sehr, wirklich",
+      "b": "very",
+      "ex": "The cake is {very} good.",
+      "exDe": "Der Kuchen ist sehr gut.",
+      "aAlt": [
+        "sehr",
+        "wirklich"
+      ]
+    },
+    {
+      "id": "big",
+      "a": "groß",
+      "b": "big",
+      "ex": "We have a {big} garden.",
+      "exDe": "Wir haben einen großen Garten."
+    },
+    {
+      "id": "fan",
+      "a": "der Fan",
+      "b": "fan",
+      "ex": "I am a big {fan} of horses.",
+      "exDe": "Ich bin ein großer Fan von Pferden.",
+      "aAlt": [
+        "Fan"
+      ]
+    },
+    {
+      "id": "fifteen",
+      "a": "fünfzehn",
+      "b": "fifteen",
+      "ex": "My brother is {fifteen} years old.",
+      "exDe": "Mein Bruder ist fünfzehn Jahre alt.",
+      "aAlt": [
+        "15"
+      ]
+    },
+    {
+      "id": "isn't",
+      "a": "ist nicht",
+      "b": "isn't",
+      "ex": "The dog {isn't} in the garden.",
+      "exDe": "Der Hund ist nicht im Garten.",
+      "bAlt": [
+        "is not",
+        "isnt"
+      ]
+    },
+    {
+      "id": "of",
+      "a": "von",
+      "b": "of",
+      "ex": "This is a photo {of} my family.",
+      "exDe": "Das ist ein Foto von meiner Familie."
+    }
+  ]
+}

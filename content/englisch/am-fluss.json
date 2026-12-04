@@ -1,0 +1,182 @@
+{
+  "id": "am-fluss",
+  "title": "Am Fluss",
+  "icon": "🌊",
+  "group": "Familie & Zuhause",
+  "order": 94,
+  "kind": "vokabeln",
+  "sides": {
+    "a": "Deutsch",
+    "b": "Englisch"
+  },
+  "items": [
+    {
+      "id": "angry",
+      "a": "wütend",
+      "b": "angry",
+      "ex": "Mum is {angry}.",
+      "exDe": "Mama ist wütend."
+    },
+    {
+      "id": "want",
+      "a": "wollen",
+      "b": "want",
+      "ex": "I {want} a dog.",
+      "exDe": "Ich will einen Hund.",
+      "bAlt": [
+        "to want"
+      ]
+    },
+    {
+      "id": "to shout",
+      "a": "schreien, rufen",
+      "b": "to shout",
+      "ex": "We {shout} \"Hello!\"",
+      "exDe": "Wir rufen „Hallo!“",
+      "aAlt": [
+        "schreien",
+        "rufen"
+      ],
+      "bAlt": [
+        "shout"
+      ]
+    },
+    {
+      "id": "hungry",
+      "a": "hungrig",
+      "b": "hungry",
+      "ex": "I am very {hungry}.",
+      "exDe": "Ich habe großen Hunger."
+    },
+    {
+      "id": "to eat",
+      "a": "essen",
+      "b": "to eat",
+      "ex": "Cats {eat} fish.",
+      "exDe": "Katzen essen Fisch.",
+      "bAlt": [
+        "eat"
+      ]
+    },
+    {
+      "id": "can't",
+      "a": "nicht können",
+      "b": "can't",
+      "ex": "I {can't} swim.",
+      "exDe": "Ich kann nicht schwimmen.",
+      "bAlt": [
+        "cannot",
+        "can not",
+        "cant"
+      ]
+    },
+    {
+      "id": "river",
+      "a": "der Fluss",
+      "b": "river",
+      "ex": "The {river} is very long.",
+      "exDe": "Der Fluss ist sehr lang.",
+      "aAlt": [
+        "Fluss"
+      ]
+    },
+    {
+      "id": "other side",
+      "a": "die andere Seite",
+      "b": "other side",
+      "ex": "The cat is on the {other side} of the river.",
+      "exDe": "Die Katze ist auf der anderen Seite des Flusses.",
+      "aAlt": [
+        "andere Seite"
+      ],
+      "hard": true
+    },
+    {
+      "id": "how",
+      "a": "wie",
+      "b": "how",
+      "ex": "Can you show me {how} it works?",
+      "exDe": "Kannst du mir zeigen, wie es geht?"
+    },
+    {
+      "id": "across",
+      "a": "über … hinweg, quer über",
+      "b": "across",
+      "ex": "The dog swims {across} the river.",
+      "exDe": "Der Hund schwimmt über den Fluss.",
+      "aAlt": [
+        "über",
+        "quer über",
+        "über hinweg"
+      ],
+      "hard": true
+    },
+    {
+      "id": "to watch",
+      "a": "beobachten, zuschauen",
+      "b": "to watch",
+      "ex": "I {watch} the birds.",
+      "exDe": "Ich beobachte die Vögel.",
+      "aAlt": [
+        "beobachten",
+        "zuschauen"
+      ],
+      "bAlt": [
+        "watch"
+      ]
+    },
+    {
+      "id": "to jump",
+      "a": "springen",
+      "b": "to jump",
+      "ex": "Horses can {jump}.",
+      "exDe": "Pferde können springen.",
+      "bAlt": [
+        "jump"
+      ]
+    },
+    {
+      "id": "tree",
+      "a": "der Baum",
+      "b": "tree",
+      "ex": "The cat is in the {tree}.",
+      "exDe": "Die Katze ist im Baum.",
+      "aAlt": [
+        "Baum"
+      ]
+    },
+    {
+      "id": "to climb",
+      "a": "(hoch)klettern",
+      "b": "to climb",
+      "ex": "I {climb} the tree.",
+      "exDe": "Ich klettere auf den Baum.",
+      "aAlt": [
+        "klettern",
+        "hochklettern"
+      ],
+      "bAlt": [
+        "climb"
+      ]
+    },
+    {
+      "id": "lucky",
+      "a": "glücklich, Glück habend",
+      "b": "lucky",
+      "ex": "You are {lucky}!",
+      "exDe": "Du hast Glück!",
+      "aAlt": [
+        "glücklich",
+        "Glück haben",
+        "Glück habend"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "a": "morgen",
+      "b": "tomorrow",
+      "ex": "See you {tomorrow}!",
+      "exDe": "Bis morgen!"
+    }
+  ]
+}
